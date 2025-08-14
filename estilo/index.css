@@ -1,0 +1,137 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+nav {
+    display:flex;
+    color : white;
+    background-color: rgb(36, 34, 34);
+    justify-content: space-around;
+}
+.barra {
+    display: flex;
+    gap:20px;
+    align-items: center;
+}
+.cerrarSesion {
+    background-color: skyblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+.main {
+    display: flex;
+    justify-content: space-evenly;
+}
+.izquierda {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    margin: 10px;
+    gap: 20px;
+    justify-content: space-around;
+    flex: 2;
+}
+.presentacion {
+    border: 2px solid rgb(227, 227, 227);
+    flex: 2;
+    border-radius: 10px;
+    
+}
+.superior {
+    background-color: #60c8f0;
+    height: 80px;
+    border-radius: 10px 10px 0px 0px;
+}
+.imagen {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin: -50px 30px;
+}
+.name {
+    color: black;
+    font-family: 'Arial', sans-serif;
+    margin: 50px 30px 20px;
+}
+.pIzquierda {
+    color:#666;
+    font-family: 'Arial', sans-serif;
+    margin: 10px 30px;
+}
+.boton {
+    color: rgb(14, 140, 190);
+    background-color: white;
+    font-family: 'Arial', sans-serif;
+    height: 40px;
+    border: none;
+    margin: 10px 30px;
+}
+.educacion {
+    border: 2px solid rgb(227, 227, 227);
+    border-radius: 10px;
+}
+.h2Educacion {
+    color: black;
+    font-family: 'Arial', sans-serif;
+    padding: 0px 0px 10px 24px;
+}
+.pEducacion {
+    margin: 5px;
+    padding: 1px 0px 0px 20px;
+}
+.derecha {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    margin: 10px;
+    gap: 20px;
+    justify-content: space-around;
+}
+.solicitudes {
+    border: 2px solid rgb(227, 227, 227);
+    display: flex;
+    border-radius: 10px;
+    flex-direction: column;
+}
+.contenedorSolicitudes {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.imagenSolicitud {
+    width: 50px;
+    height: 50px;
+    border-radius: 40%;
+    border: 2px solid rgb(119, 174, 240);
+    margin: 10px;
+}
+.botonSolicitud {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid white;
+    margin: 10px;
+}
+.tusConexiones {
+    border: 2px solid rgb(227, 227, 227);
+    border-radius: 10px;
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+.contenedorConexiones {
+    display: flex;
+    flex-direction: row;
+    align-items: center
+}
+.imagenConexiones {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid black;
+    margin: 10px;
+}
